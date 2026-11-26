@@ -1,0 +1,41 @@
+print ("Salam, kinoteatrımıza xoş gəlmisiniz")
+print ("Biletin qiyməti 20 manatdır")
+
+ad = input ("Zəhmət olmasa adınızı daxil edin: ")
+
+while True:
+    yas = input("Yaşınızı girin: ")
+
+    if yas.isdigit():
+        yas = int(yas)
+        if 0< yas <= 130:
+            break
+        else:
+            print("Yaşınızı daxil edin zəhmət olmasa")
+    else:
+        print("Rəqəm daxil edin zəhmət olmasa")
+
+while True:
+    say = input("Neçə bilet alırsınız? ")
+
+    if say.isdigit():
+        say = int(say)
+        if 0< say <=20:
+            break
+        else:
+            print("Zəhmət olmasa 0, 20 arası rəqəm daxil edin")
+    else:
+        print("Rəqəm daxil edin zəhmət olmasa")
+
+bilet=20  #biletin qiyməti 20 manatdır
+
+if yas>=23:
+    print("Sizə endirim tətbiq etmək olmur")
+    print(ad + " biletin yekun qiyməti:" + str(bilet*say) + " manatdır.")
+
+elif 18<=yas<23:
+    print("Sizə 20% endirim tətbiq olunur: ")
+    print(ad + " biletin yekun qiyməti:" + str(bilet*say -((bilet*say)*20)/100) + " manatdır.")
+else:
+    print(ad+ ", siz bilet ala bilmirsiniz")
+    print("Sizin yaşınız yetkin deyil")
